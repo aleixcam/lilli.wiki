@@ -24,7 +24,7 @@ Update existing entity with new data
 const { UsersTable } = require('./model/table/users')
 
 const usersTable = new UsersTable()
-const user = usersTable
+let user = usersTable
     .where({ username: 'mattbellamy' })
     .first()
 
@@ -44,5 +44,5 @@ const user = usersTable
     .where({ username: 'rocketbabydoll' })
     .first()
 
-usersTable.delete(user) // returns confirmation (true = deleted)
+const confirm = usersTable.delete(user) // returns confirmation (true = deleted)
 ```
