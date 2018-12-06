@@ -63,3 +63,13 @@ By default an entity contains an `id` field, which is the default primary key fo
 ```
 
 The data JSON, only created if not exists. Is an empty array to represent a table without entities
+
+### Removing a model
+
+The CLI also comes with a remove option:
+
+```
+lilli remove users
+```
+
+It will remove all files related to the specified model, except for the JSON data. Is up to you to decide whether you want to delete it or not.
