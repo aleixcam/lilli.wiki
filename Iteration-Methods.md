@@ -67,39 +67,3 @@ const allUsers = usersTable.all() // Return all elements in the query
 const usersTable = new UsersTable(allUsers) // You can start the query with a previous collection
 const countUsers = usersTable.count() // Return the count of all elements in the query
 ```
-
-#### Save data
-
-```javascript
-const { UsersTable } = require('./model/table/users')
-
-// Create a new entity
-const usersTable = new UsersTable()
-let user = usersTable.newEntity({
-    username: 'mattbellamy',
-    name: 'Matthew',
-    surname: 'Bellamy',
-    email: 'matt@muse.mu'
-}) // returns new entity
-
-// Insert new data
-user = usersTable.save(user) // returns saved entity
-
-// Update existing entity with new data
-user.username = 'rocketbabydoll'
-user = usersTable.save(user)
-```
-
-#### Delete data
-
-```javascript
-const { UsersTable } = require('./model/table/users')
-
-// Create a new entity
-const usersTable = new UsersTable()
-const user = usersTable.where({ username: 'rocketbabydoll' }).first()
-
-// Delete entity
-usersTable.delete(user) // returns confirmation (true = deleted)
-
-```
