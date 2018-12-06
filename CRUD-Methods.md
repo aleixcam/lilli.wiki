@@ -25,7 +25,7 @@ const { UsersTable } = require('./model/table/users')
 
 const usersTable = new UsersTable()
 const user = usersTable
-    .where({ username: 'mattbellamy })
+    .where({ username: 'mattbellamy' })
     .first()
 
 user.username = 'rocketbabydoll'
