@@ -36,3 +36,14 @@ class UsersTable extends Table {
 
 module.exports = UsersTable
 ```
+
+### Methods
+
+Embed a related table
+
+```javascript
+const usersTable = new UsersTable()
+const users = usersTable
+    .contains(['posts'])
+    .all()
+```
