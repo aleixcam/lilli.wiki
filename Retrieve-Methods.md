@@ -1,4 +1,4 @@
-#### All
+### All
 
 Return all elements in the query as an array of objects
 
@@ -9,7 +9,7 @@ const usersTable = new UsersTable()
 const allUsers = usersTable.all()
 ```
 
-#### First
+### First
 
 Return the first entity founded as an object
 
@@ -22,7 +22,7 @@ const user = usersTable
     .first() // Return the first element founded
 ```
 
-#### Get
+### Get
 
 Retrieve an entity by its primary key
 
@@ -33,7 +33,7 @@ const usersTable = new UsersTable()
 const user = usersTable.get(id)
 ```
 
-#### Count
+### Count
 
 Return the count of all entities in the query
 
@@ -45,7 +45,7 @@ const usersTable = new UsersTable()
 const countUsers = usersTable.count()
 ```
 
-#### Group
+### Group
 
 Return entities grouped by the specified key, many keys create groups recursively
 
