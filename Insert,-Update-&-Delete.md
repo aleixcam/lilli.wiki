@@ -44,6 +44,5 @@ const user = usersTable
     .where({ username: 'rocketbabydoll' })
     .first()
 
-// Delete entity
 usersTable.delete(user) // returns confirmation (true = deleted)
 ```
