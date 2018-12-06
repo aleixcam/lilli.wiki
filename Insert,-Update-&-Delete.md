@@ -1,4 +1,4 @@
-#### Insert data
+### Insert data
 
 Create a new entity and insert the new data
 
@@ -16,7 +16,7 @@ let user = usersTable.newEntity({
 user = usersTable.save(user) // returns saved entity
 ```
 
-#### Update data
+### Update data
 
 Update existing entity with new data
 
@@ -32,7 +32,7 @@ user.username = 'rocketbabydoll'
 user = usersTable.save(user) // returns updated entity
 ```
 
-#### Delete data
+### Delete data
 
 Delete entity and its data
 
