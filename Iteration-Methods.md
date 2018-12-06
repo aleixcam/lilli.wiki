@@ -1,4 +1,4 @@
-#### Select
+### Select
 
 Array of keys to be selected, the primary key will always be selected
 
@@ -11,7 +11,7 @@ const users = usersTable
     .all()
 ```
 
-#### Where
+### Where
 
 Object where key is the value name and the value is the value to search, only exact values
 
@@ -24,7 +24,7 @@ usersTable.where({ name: 'John', surname: 'Doe' })
     .all()
 ```
 
-#### Order
+### Order
 
 Object where key is the value name and the value order direction
 
