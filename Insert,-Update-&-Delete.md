@@ -1,4 +1,4 @@
-#### Save data
+#### Insert data
 
 Create a new entity and insert the new data
 
