@@ -19,7 +19,7 @@ const { UsersTable } = require('./model/table/users')
 const usersTable = new UsersTable()
 const user = usersTable
     .where({ active: true })
-    .first() // Return the first fount element
+    .first() // Return the first item found
 ```
 
 ### Get
